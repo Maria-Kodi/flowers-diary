@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowers Diary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:ital,wght@1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Flowers Diary</h1>
+    <p>Photographed on my phone, one bloom at a time.</p>
+    <div class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="fav">Favorites ♥</button>
+    </div>
+  </header>
+
+  <main id="gallery"></main>
+
+  <dialog id="modal">
+    <button id="close" aria-label="Close">✕</button>
+    <img id="modal-img" src="" alt="">
+    <div class="modal-body">
+      <h2 id="modal-title"></h2>
+      <p id="modal-note"></p>
+      <p id="modal-fact"></p>
+    </div>
+  </dialog>
+
+  <footer>© 2026 Maria Kodi. Made with 🌸</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
